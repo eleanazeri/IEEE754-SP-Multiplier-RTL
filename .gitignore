@@ -1,0 +1,15 @@
+# Questa / ModelSim compilation artefacts
+work/
+transcript
+vsim.wlf
+*.log
+*.wlf
+*.vstf
+
+# Waveform databases
+*.vcd
+*.fsdb
+
+# OS
+Thumbs.db
+.DS_Store
